@@ -1,0 +1,126 @@
+/* === GLOBAL === */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+
+    /* Default fon rasmi (quyoshli ob-havo) */
+    background: url("images/sunny.jpg") no-repeat center center/cover;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #a8fff1;
+    text-shadow: 0 2px 4px rgba(64, 0, 255, 0.7);
+}
+
+/* === MAIN BOX === */
+.container {
+    width: 400px;
+    background: linear-gradient(135deg, rgb(18, 250, 223), rgba(0, 0, 255, 0.7)); 
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgb(255, 255, 255), 0 0 20px rgb(0, 255, 166) inset;
+    text-align: center;
+    backdrop-filter: blur(5px);
+    border: 2px solid rgba(5, 236, 233, 0.936);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: scale(1.03);
+    box-shadow: 0 20px 40px rgb(248, 246, 246), 0 0 30px rgb(255, 255, 255) inset;
+}
+
+/* TITLE */
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #ffffff, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: titleGlow 2s infinite alternate;
+}
+
+/* === SELECT === */
+select {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 2px solid #fff;
+    outline: none;
+    font-size: 16px;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #0cdae8, #0ae9f0);
+    color: #111;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+select:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(255,255,255,0.6);
+}
+
+/* === BUTTON === */
+button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(45deg, #3d01f0, #3a05fa);
+    color: #e5e4e9;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+button:hover {
+    background: linear-gradient(45deg, #1041f4fb, #0318fdfd);
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 10px 20px rgba(251, 248, 248, 0.995);
+}
+
+/* === WEATHER CARD === */
+.weather-box {
+    margin-top: 25px;
+    background: linear-gradient(135deg, rgb(3, 255, 217), #01ffd9);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: left;
+    border-left: 4px solid #001aff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.weather-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgb(255, 255, 255);
+}
+
+.weather-box h2 {
+    margin: 0 0 10px;
+    font-size: 22px;
+    color: #000000dd;
+}
+
+.weather-box p {
+    font-size: 16px;
+    margin: 6px 0;
+    color: #000000;
+}
+
+/* Hidden */
+.hidden {
+    display: none;
+}
+
+/* === ANIMATIONS === */
+@keyframes titleGlow {
+    0% { text-shadow: 0 0 5px #ffffff, 0 0 10px #ffffff; }
+    50% { text-shadow: 0 0 10px #f9fbfe, 0 0 20px #ffffff; }
+    100% { text-shadow: 0 0 5px #fffdff, 0 0 10px #ffffff; }
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O‘zbekiston Ob-Havo Ilovasi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🌤 O‘zbekiston Ob-Havo Ilovasi</h1>
+
+        <label for="regionSelect">Hududni tanlang:</label>
+        <select id="regionSelect">
+            <option value=""> Hududni tanlang </option>
+            <option value="Tashkent">Toshkent viloyati</option>
+            <option value="Samarkand">Samarqand viloyati</option>
+            <option value="Bukhara">Buxoro viloyati</option>
+            <option value="Khiva">Xorazm viloyati</option>
+            <option value="Namangan">Namangan viloyati</option>
+            <option value="Andijan">Andijon viloyati</option>
+            <option value="Fergana">Farg‘ona viloyati</option>
+            <option value="Navoiy">Navoiy viloyati</option>
+            <option value="Qashqadaryo">Qashqadaryo viloyati</option>
+            <option value="Surxondaryo">Surxondaryo viloyati</option>
+            <option value="Sirdaryo">Sirdaryo viloyati</option>
+            <option value="Jizzakh">Jizzax viloyati</option>
+            <option value="Beruniy">Qoraqalpog‘iston Respublikasi</option>
+        </select>
+
+        <button id="getWeatherBtn">Ob-havoni ko‘rish</button>
+
+        <div id="weatherResult" class="weather-box hidden">
+            <h2 id="cityName"></h2>
+            <p><strong>Harorat:</strong> <span id="temperature"></span></p>
+            <p><strong>Holati:</strong> <span id="condition"></span></p>
+            <p><strong>Namlik:</strong> <span id="humidity"></span></p>
+            <p><strong>Shamol tezligi:</strong> <span id="wind"></span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
